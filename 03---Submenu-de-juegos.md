@@ -14,7 +14,8 @@ A la derecha, el panel con los siguientes items:
 
 Para generar una textura QR, se puede usar el siguiente metodo:
 
-`var qr_code: QrCode = QrCode.new()
+```
+var qr_code: QrCode = QrCode.new()
 
 # choose the level of error correction (LOW, MEDIUM, QUARTILE, HIGH)
 qr_code.error_correct_level = QrCode.ERROR_CORRECT_LEVEL.LOW
@@ -22,4 +23,5 @@ qr_code.error_correct_level = QrCode.ERROR_CORRECT_LEVEL.LOW
 var texture: ImageTexture = qr_code.get_texture("Godot") # Add your text here
 
 var qr_code_image := $Path/To/QrCodeImage
-qr_code_image.texture = texture`
+qr_code_image.texture = texture
+```
