@@ -1,15 +1,35 @@
 Welcome to the Play-Jam-Launcher-2 wiki!
 
-Input map del proyecto:
-
-Fuentes del proyecto:
+## Fuentes del proyecto
 
 * default: Barlow-medium
 * headers: Barlow-black
 * subtitles: Barlow-light
 
-Clases singleton:
+## Clases singleton
 
 Events -> Contiene todas las señales globales que cualquier nodo puede disparar o sucribirse.
 
 Globals -> Contiene todas las variables y utilidades de configuración que todos los nodos deberían compartir y poder ver.
+
+## Colección de juegos 
+
+Cada categoría debe tener su carpeta y luego cada juego debe tener tambien su carpeta única. Dentro de cada juego, deberán estar los sigiuentes archivos para que sea reconocido:
+
+* Ejecutable.exe -> *El ejecutable del juego*
+* Cover.png -> *la imágen que se usará como portada para presentar el juego en el menú*
+* info.json -> *archivo con los datos específicos de cada juego*
+
+## Estructura del JSON
+
+Estos son los datos que se leeran del JSON:
+
+```
+{
+title: "",
+year: 0,
+author: "",
+link: "",
+description: "",
+}
+```
