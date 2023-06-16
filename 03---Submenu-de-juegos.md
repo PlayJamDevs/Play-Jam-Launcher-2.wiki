@@ -25,3 +25,5 @@ var texture: ImageTexture = qr_code.get_texture("Godot") # Add your text here
 var qr_code_image := $Path/To/QrCodeImage
 qr_code_image.texture = texture
 ```
+
+Los datos de los juegos serán leídos de un JSON que deberá estar ubicado en la raíz de la carpeta del juego.
