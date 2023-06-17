@@ -10,7 +10,7 @@ A la derecha, el panel con los siguientes items:
 * **Autor**: nombre del estudio o responsable (separar con comas si son muchos)
 * **Link**: link directo al juego en itch.io o Steam, el link principal
 * **Descripcion**: descripcion del juego.
-* **QR**: el QR debe ir en la parte superior derecha o inferior izquierda y debe generarse automaticamente a partir de la url principal que lleva al juego.
+* **QR**: el QR debe ir en la parte superior o inferior derecho y debe generarse automaticamente a partir de la url principal que lleva al juego.
 
 Para generar una textura QR, se puede usar el siguiente metodo:
 
