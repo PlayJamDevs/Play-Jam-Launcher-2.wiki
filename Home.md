@@ -21,7 +21,8 @@ Cada categoría debe tener su carpeta y luego cada juego debe tener tambien su c
 * info.json -> *archivo con los datos específicos de cada juego*
 
 El ejecutable es **requerido** para que los juegos sean reconocidos.
-Los archivos **cover.png** y **info.json** no son necesarios. En caso de no estar presentes, dejar los datos en blanco y colocar una imágen como placeholder (llmada )para mostrar que el cover no existe.
+
+Los archivos **cover.png** y **info.json** no son necesarios. En caso de no estar presentes, dejar los datos en blanco y colocar una imágen como placeholder (podemos llamarla `unknown_error.png`)para mostrar que el cover no existe.
 
 ## Estructura del JSON
 
