@@ -14,11 +14,14 @@ Globals -> Contiene todas las variables y utilidades de configuración que todos
 
 ## Colección de juegos 
 
-Cada categoría debe tener su carpeta y luego cada juego debe tener tambien su carpeta única. Dentro de cada juego, deberán estar los sigiuentes archivos para que sea reconocido:
+Cada categoría debe tener su carpeta y luego cada juego debe tener tambien su carpeta única. Dentro de cada juego, deberán estar los siguientes archivos:
 
-* Ejecutable.exe -> *El ejecutable del juego*
-* Cover.png -> *la imágen que se usará como portada para presentar el juego en el menú*
+* <nombre_del_ejecutable>.exe -> *El ejecutable del juego*
+* cover.png -> *la imágen que se usará como portada para presentar el juego en el menú*
 * info.json -> *archivo con los datos específicos de cada juego*
+
+El ejecutable es **requerido** para que los juegos sean reconocidos.
+Los archivos **cover.png** y **info.json** no son necesarios. En caso de no estar presentes, dejar los datos en blanco y colocar una imágen como placeholder (llmada )para mostrar que el cover no existe.
 
 ## Estructura del JSON
 
