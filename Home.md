@@ -41,3 +41,11 @@ description: "",
 ## Controles
 
 ![image](https://github.com/PlayJamDevs/Play-Jam-Launcher-2/assets/111393321/c46d2b70-2184-4edd-8284-7f1da7fe5d18)
+
+### Teclado: 
+
+* WASD: navegar menú
+* ENTER: seleccionar
+* ESC: volver
+
+**La aplicación del launcher no debe poder cerrarse, solamente forzándola con ALT + F4**.
